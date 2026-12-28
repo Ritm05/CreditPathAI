@@ -447,9 +447,9 @@ If you find this project useful, consider giving the repository a â­.
 
 ## Dataset Licensing and Privacy
 
-The candidate dataset source is the [Loan Default Dataset on Kaggle](https://www.kaggle.com/datasets/nikhil1e9/loan-default), listed under the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
+The verified dataset source is the [Loan Default Dataset on Kaggle](https://www.kaggle.com/datasets/yasserh/loan-default-dataset), listed under the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
 
-The exact provenance of the training dataset is pending final verification.
+The training dataset was verified against the downloaded Kaggle dataset using an exact comparison of parsed values, columns and row order.
 
 The deployment repository excludes the original borrower-level dataset and legacy borrower and loan files.
 
@@ -463,3 +463,13 @@ The application uses:
 The original dataset is required for retraining and reproducing the evaluation reports, but not for running the deployed application.
 
 CreditPathAI is an educational machine learning prototype and is not intended for automated lending decisions.
+
+### Evaluation Privacy Precautions
+
+- Original borrower-level datasets are excluded from this repository.
+- SHAP explanations use 50 synthetic reference applicant profiles.
+- Fairness statistics are suppressed for groups containing fewer than 100 applicants or fewer than 20 actual positive or negative cases.
+- These precautions reduce disclosure risks but do not constitute a formal privacy guarantee.
+- CreditPathAI is an educational prototype, not a production lending system.
+
+The published ROC and precision-recall curves contain up to 100 representative points per model. Full-resolution evaluation curves are retained locally. Reported ROC-AUC and Average Precision metrics are calculated from the original evaluation results.
