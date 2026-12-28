@@ -1,0 +1,45 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Original datasets
+Loan_default.csv
+Loan_default_backup.csv
+Borrower.txt
+Borrower_Prod.txt
+Loan.txt
+Loan_Prod.txt
+
+# Temporary scripts
+inspect_model.py
+inspect_training.py
+
+# Operating system files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
