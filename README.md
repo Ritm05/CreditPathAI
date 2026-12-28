@@ -473,3 +473,16 @@ CreditPathAI is an educational machine learning prototype and is not intended fo
 - CreditPathAI is an educational prototype, not a production lending system.
 
 The published ROC and precision-recall curves contain up to 100 representative points per model. Full-resolution evaluation curves are retained locally. Reported ROC-AUC and Average Precision metrics are calculated from the original evaluation results.
+
+## Live Application
+
+CreditPathAI is deployed on Streamlit Community Cloud.
+
+[Launch CreditPathAI](https://creditpathai.streamlit.app)
+
+The application supports interactive credit risk assessment,
+explainable AI, what-if simulations, batch predictions,
+model comparison and fairness analysis.
+
+This application is intended for educational and demonstration
+purposes only. Use synthetic applicant information.
